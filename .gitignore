@@ -1,0 +1,20 @@
+# Airflow logs & runtime files
+airflow/logs/
+airflow/*.cfg
+airflow/*.db
+airflow/webserver_config.py
+
+# Local data lake files
+data/
+
+# dbt build artifacts
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# Python & macOS
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+EOF
